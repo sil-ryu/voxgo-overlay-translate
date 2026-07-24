@@ -1,0 +1,33 @@
+# Build outputs
+/app/build/
+/build/
+*.apk
+*.aab
+
+# Gradle
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# Kotlin
+.kotlin/
+
+# Local machine config (SDK path etc.) - never portable across machines
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Vosk models - too large for git (small ~95MB, full ~1.6GB) and easy to
+# re-download; see README for setup instructions.
+/app/src/main/assets/model-ja-small/
+/app/src/main/assets/model-ja-full/
+
+# Logs
+*.log

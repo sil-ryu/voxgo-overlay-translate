@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#14161A">
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="VoxGo Overlay Translate"
+        android:textColor="#FFFFFF"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Listens through the microphone and shows a floating live translation over any app (HelloTalk calls, in-person chats, etc). Put the call on speaker so the mic can hear it."
+        android:textColor="#B7C4D8"
+        android:textSize="14sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="Friend is speaking:"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp" />
+
+    <Spinner
+        android:id="@+id/sourceLanguageSpinner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:entries="@array/source_language_labels" />
+
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:textColor="#FFAA00"
+        android:textSize="13sp" />
+
+    <Button
+        android:id="@+id/grantOverlayButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="1. Allow floating overlay" />
+
+    <Button
+        android:id="@+id/grantMicButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="2. Allow microphone" />
+
+    <Button
+        android:id="@+id/downloadModelButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="3. Download offline translation model" />
+
+    <CheckBox
+        android:id="@+id/headphoneModeCheckbox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="Capture call audio directly (headphones OK, Japanese only)"
+        android:textColor="#FFD37A"
+        android:textSize="13sp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:text="Reads HelloTalk's audio digitally instead of through the mic, so headphones work. Only tested to the extent HelloTalk allows it - if it doesn't, you'll see no transcriptions and should turn this off and use speakerphone instead."
+        android:textColor="#6B7A90"
+        android:textSize="11sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="Your PC's Ollama server (optional, for higher-quality personality-preserving replies):"
+        android:textColor="#FFFFFF"
+        android:textSize="13sp" />
+
+    <EditText
+        android:id="@+id/ollamaServerInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:hint="192.168.1.x:11434 (leave blank to use offline translation only)"
+        android:textColorHint="#5A6B80"
+        android:textColor="#FFFFFF"
+        android:textSize="13sp"
+        android:background="#1A1E24"
+        android:padding="10dp"
+        android:inputType="textUri"
+        android:singleLine="true" />
+
+    <Button
+        android:id="@+id/scanQrButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="Scan QR code from VoxGo overlay" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Only used for translating your own replies (English to Japanese) with your personality preserved. Your friend's Japanese is still translated instantly on-device. Requires your PC's Ollama running and both devices on the same WiFi."
+        android:textColor="#6B7A90"
+        android:textSize="11sp" />
+
+    <Button
+        android:id="@+id/toggleServiceButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Start Live Translation" />
+
+</LinearLayout>
+</ScrollView>
